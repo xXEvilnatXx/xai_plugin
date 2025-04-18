@@ -7,7 +7,6 @@ If you want to install a PKG manually, make sure it is the one for your version,
 
 - **CFW 4.92 PEX/D-PEX:** xai_updater.pkg
 - **CFW 4.81-4.89/4.92:** xai_updater_cex.pkg
-- **CFW 4.92 DEX:** xai_updater_dex.pkg
 - **CFW 4.84 REBUG DECR LE:** xai_updater_rebug_decr.pkg
 
 
@@ -18,7 +17,10 @@ The application uses beeps to let the user know if the update has been completed
 - **TRIPLE BEEP:** Error when updating
 
 
-## Updater package version: 1.21 :package: :new:
+## Updater package version: 1.22 :package: :new:
+- [XAI] Added [Overclock Tools] menu
+
+## Updater package version: 1.21 :package:
 - [XAI] Merged options [Resize VFLASH/NAND Regions] and [Install Petitboot] in [Install OtherOS]
 - [XAI] Added [CFW 4.92 Fixes] in xai_plugin
 	* download_plugin.sprx: Fixed error while downloading to internal HDD
