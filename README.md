@@ -17,7 +17,11 @@ The application uses beeps to let the user know if the update has been completed
 - **TRIPLE BEEP:** Error when updating
 
 
-## Updater package version: 1.22 :package: :new:
+## Updater package version: 1.23 :package: :new:
+- [XAI] Updated overclock code (Thanks to Chattrapat Sangmanee [@chattrapat_s])
+- [XAI] Added more core/memory frequencies (300MHz - 1050MHz)
+
+## Updater package version: 1.22 :package:
 - [XAI] Added [Overclock Tools] menu
 
 ## Updater package version: 1.21 :package:
