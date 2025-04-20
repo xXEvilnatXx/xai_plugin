@@ -14,5 +14,41 @@ The application uses beeps to let the user know if the update has been completed
 - **TRIPLE BEEP:** Error when updating
 
 
-## Updater package version: 1.0 :package: :new:
+## Updater package version: 1.10 :pack
+**<ins>ps2_emu_updater_mod.pkg</ins>**
+- Updated ps2_netemu.self, implemented manual/auto/SYSCON temps (By kozarovv and mrjaredbeta)
+- Fixed FPS display to not show random values for the first 1-2 seconds after enabling the menu
+- Added Fan Control (Manual and Automatic)
+- Added current Fan Settings display (Select button in the main menu, also when changing the current fan mode)
+
+## Updater package version: 1.0 :package:
 - Initial release
+
+
+## ps2_netemu.self (MOD)
+**<ins>WARNING!</ins>** New fan related functions require a single patch in LV1.
+The emulator is not compatible with firmware that lacks that patch.
+(https://www.psdevwiki.com/ps3/Talk:PS2_Emulation#Patch_System_Manager_to_allow_PS2_emulators_Fan_Control)
+
+To set manual mode fan speed, in the main menu press **SQUARE** and:
+- **Left D-pad**: -1%
+- **Right D-pad**: +1%
+- **L1**: -5%
+- **R1**: +5%
+
+In manual mode, fan speed is limited to a 21% - 80% range. Trying to go higher does nothing, trying to go lower re-enables Syscon Mode automatic fan control.
+**<ins>WARNING!</ins>** Keeping your fan speed in the range of 21% - 30% for a longer time can be harmful to the PS3!
+Remember that when the FAN is set to manual speed, it will not ramp up if the PS3 is overheating!
+Use the 21% - 30% range only if you are 100% sure that your PS3 is not having overheating issues.
+
+To set a new automatic fan speed mode, in the main menu press **Square + Start**
+
+This mode has 4 different settings available (toggle them through the next **START + SQUARE** presses).
+Modes are 60°C/65°C/70°C/75°C. This is the maximum temperature that the new auto mode will try to maintain by changing the current fan speed.
+At first, the fan speed can be a little high, but give it 2-3 minutes and it will find the lowest fan speed that ensures the selected temperature is maintained.
+When the mode is 75°C, the next press of **START + SQUARE** will revert to syscon mode.
+
+## Credits
+- Thanks to kozarovv and mrjaredbeta for his great research about PS2 EMUs
+- Big thanks to kamilb880 for testing this so many times
+- Evilnat and Aldotools for original cobra fan control algorithm, on which auto mode implementation heavily relies on
