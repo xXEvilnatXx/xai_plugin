@@ -14,7 +14,7 @@ The application uses beeps to let the user know if the update has been completed
 - **TRIPLE BEEP:** Error when updating
 
 
-## Updater package version: 1.10 :pack
+## Updater package version: 1.10 :package: :new:
 **<ins>ps2_emu_updater_mod.pkg</ins>**
 - Updated ps2_netemu.self, implemented manual/auto/SYSCON temps (By kozarovv and mrjaredbeta)
 - Fixed FPS display to not show random values for the first 1-2 seconds after enabling the menu
@@ -31,10 +31,10 @@ The emulator is not compatible with firmware that lacks that patch.
 (https://www.psdevwiki.com/ps3/Talk:PS2_Emulation#Patch_System_Manager_to_allow_PS2_emulators_Fan_Control)
 
 To set manual mode fan speed, in the main menu press **SQUARE** and:
-- **Left D-pad**: -1%
-- **Right D-pad**: +1%
-- **L1**: -5%
-- **R1**: +5%
+- **Left D-pad:** -1%
+- **Right D-pad:** +1%
+- **L1:** -5%
+- **R1:** +5%
 
 In manual mode, fan speed is limited to a 21% - 80% range. Trying to go higher does nothing, trying to go lower re-enables Syscon Mode automatic fan control.
 **<ins>WARNING!</ins>** Keeping your fan speed in the range of 21% - 30% for a longer time can be harmful to the PS3!
