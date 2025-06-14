@@ -17,7 +17,10 @@ The application uses beeps to let the user know if the update has been completed
 - **TRIPLE BEEP:** Error when updating
 
 
-## Updater package version: 1.23 :package: :new:
+## Updater package version: 1.24 :package: :new:
+- [XAI] Added [Toggle XMB Waves] option for FW 2.70 waves (Only PEX/D-PEX/CEX)
+
+## Updater package version: 1.23 :package:
 - [XAI] Updated overclock code (Thanks to Chattrapat Sangmanee [@chattrapat_s])
 - [XAI] Added more core/memory frequencies (300MHz - 1050MHz)
 
