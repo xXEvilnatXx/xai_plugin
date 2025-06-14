@@ -11,9 +11,13 @@ The application uses beeps to let the user know if the update has been completed
 - **TRIPLE BEEP:** Error when updating
 
 
-## Updater package version: 1.01 :package: :new:
+## Updater package version: 1.2 :package: :new:
+ - lines.qrc.mod: FW 2.70 waves
+
+
+## Updater package version: 1.1 :package:
  - nas_plugin.sprx: Fixed error 8002AE32 while installing all PKGs in non QA flagged PS3
 
 
-## Updater package version: 1.0 :package:
+## Updater package version: 1.1 :package:
 - Fix for download_plugin.sprx (Fixed error while download files to internal HDD)
