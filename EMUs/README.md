@@ -67,7 +67,6 @@ Full button combo map in emu's menu:
 - **SQUARE + START:** Toggle fan mode (MANUAL(SYSCON) / AUTO 60 / AUTO 65 / AUTO 70 / AUTO 75)
 - **SQUARE + DPAD R/L:** Fan speed +/-1% (while being in MANUAL mode)
 - **SQUARE + R1/L1:** Fan speed +/-5% (while being in MANUAL mode)
-
 - **CIRCLE + SELECT:** Enable in-game indicators. Press and hold for 3 seconds button combo (Works only in-game)
 - **SQUARE + SELECT:** One-time popup with temps/FPS indicators
 
