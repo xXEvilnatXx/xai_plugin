@@ -14,7 +14,14 @@ The application uses beeps to let the user know if the update has been completed
 - **TRIPLE BEEP:** Error when updating
 
 
-## Updater package version: 1.10 :package: :new:
+## Updater package version: 1.20 :package: :new:
+**<ins>ps2_emu_updater_mod.pkg</ins>**
+- ps2_gxemu.self
+	+ CELL/RSX/SB(South Bridge)/FPS indicator
+	+ Control of FAN speed from the emulator
+	+ Fix for 'Crazy Taxi Greatest Hits' 
+
+## Updater package version: 1.10 :package:
 **<ins>ps2_emu_updater_mod.pkg</ins>**
 - Updated ps2_netemu.self, implemented manual/auto/SYSCON temps (By kozarovv and mrjaredbeta)
 - Fixed FPS display to not show random values for the first 1-2 seconds after enabling the menu
@@ -31,8 +38,8 @@ The emulator is not compatible with firmware that lacks that patch.
 (https://www.psdevwiki.com/ps3/Talk:PS2_Emulation#Patch_System_Manager_to_allow_PS2_emulators_Fan_Control)
 
 To set manual mode fan speed, in the main menu press **SQUARE** and:
-- **Left D-pad:** -1%
-- **Right D-pad:** +1%
+- **LEFT D-PAD:** -1%
+- **RIGHT D-PAD:** +1%
 - **L1:** -5%
 - **R1:** +5%
 
@@ -41,12 +48,28 @@ In manual mode, fan speed is limited to a 21% - 80% range. Trying to go higher d
 Remember that when the FAN is set to manual speed, it will not ramp up if the PS3 is overheating!
 Use the 21% - 30% range only if you are 100% sure that your PS3 is not having overheating issues.
 
-To set a new automatic fan speed mode, in the main menu press **Square + Start**
+To set a new automatic fan speed mode, in the main menu press **SQUARE + START**
 
 This mode has 4 different settings available (toggle them through the next **START + SQUARE** presses).
 Modes are 60°C/65°C/70°C/75°C. This is the maximum temperature that the new auto mode will try to maintain by changing the current fan speed.
 At first, the fan speed can be a little high, but give it 2-3 minutes and it will find the lowest fan speed that ensures the selected temperature is maintained.
 When the mode is 75°C, the next press of **START + SQUARE** will revert to syscon mode.
+
+## ps2_gxemu.self (MOD)
+**<ins>WARNING!</ins>** New fan related functions require a single patch in LV1.
+The emulator is not compatible with firmware that lacks that patch.
+To enable menu indicator press **PS BUTTON** to invoke gxemu menu and hold **SQUARE** button. Controller string will temporarily be replaced by indicators (while holding SQUARE).
+(https://www.psx-place.com/threads/release-ps2_gxemu-modded-by-kozarovv-fan-control-in-game-cell-rsx-fps-indicators.47809/)
+
+Full button combo map in emu's menu:
+**SQUARE:** Shows temps/FPS indicators
+**SQUARE + SELECT:** Shows current fan mode
+**SQUARE + START:** Toggle fan mode (MANUAL(SYSCON) / AUTO 60 / AUTO 65 / AUTO 70 / AUTO 75)
+**SQUARE + DPAD R/L:** Fan speed +/-1% (while being in MANUAL mode)
+**SQUARE + R1/L1:** Fan speed +/-5% (while being in MANUAL mode)
+
+**CIRCLE + SELECT:** Enable in-game indicators. Press and hold for 3 seconds button combo (Works only in-game)
+**SQUARE + SELECT:** One-time popup with temps/FPS indicators
 
 ## Credits
 - Thanks to kozarovv and mrjaredbeta for his great research about PS2 EMUs
