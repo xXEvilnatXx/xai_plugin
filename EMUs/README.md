@@ -2,7 +2,7 @@
 
 You can check and download the latest PS1/PS2 emulators update package
 
-Packages should work for every CFW version from 4.85 to 4.92 version
+Packages should work for every CFW version from 4.85 to 4.93 version
 
 - **ps2_emu_updater_cobra.pkg:** Install OFW PS1 and PS2 emulators compiled with Cobra
 - **ps2_emu_updater_mod.pkg:** Install PS1 and PS2 emulators modified by mrjaredbeta and kozarovv
@@ -14,7 +14,28 @@ The application uses beeps to let the user know if the update has been completed
 - **TRIPLE BEEP:** Error when updating
 
 
-## Updater package version: 1.20 :package: :new:
+## Updater package version: 1.22 :package: :new:
+**<ins>ps2_emu_updater_mod.pkg</ins>**
+- ps2_netemu.self / ps2_gxemu.self
+   - Added option to set custom/dynamic temp/speed in PS2 games (need latest EMUs from kozarovv)
+   - fan.bin layout for custom values
+   		/dev_hdd0/vm/ne/fan.bin
+   		/dev_hdd0/vm/gx/fan.bin
+   		byte[0] = is_auto_mode
+	 	byte[1] = max_temp_for_auto
+	 	byte[2] = manual_speed
+		If byte[0] is 0, manual_speed is used
+		If byte[0] is not 0, max_temp_for_auto is used (value 01 is recommended for future compatibility)
+
+## Updater package version: 1.21 :package:
+- ps2_netemu.self / ps2_gxemu.self 
+   - FAN settings loading on PS2 game boot
+   - Max temp in range 60-75°C (0x3C - 0x4B)
+   - Place the FAN control file in dev_hdd0/vm/gx/fan.bin for gxemu
+   - Place the FAN control file in dev_hdd0/vm/ne/fan.bin for netemu
+   - Since fan control is critical feature, USE WITH CAUTION
+
+## Updater package version: 1.20 :package:
 **<ins>ps2_emu_updater_mod.pkg</ins>**
 - ps2_gxemu.self
 	+ CELL/RSX/SB(South Bridge)/FPS indicator
