@@ -5,8 +5,8 @@ You can check and download the latest xai_plugin update package
 
 If you want to install a PKG manually, make sure it is the one for your version, otherwise it will not work:
 
-- **CFW 4.92 PEX/D-PEX:** xai_updater.pkg
-- **CFW 4.81-4.89/4.92:** xai_updater_cex.pkg
+- **CFW 4.93 PEX/D-PEX:** xai_updater.pkg
+- **CFW 4.81-4.89/4.93:** xai_updater_cex.pkg
 - **CFW 4.84 REBUG DECR LE:** xai_updater_rebug_decr.pkg
 
 
@@ -17,7 +17,16 @@ The application uses beeps to let the user know if the update has been completed
 - **TRIPLE BEEP:** Error when updating
 
 
-## Updater package version: 1.24 :package: :new:
+## Updater package version: 1.25 :package: :new:
+- [XAI] Added support for CFW 4.93
+- [XAI] Added option to set custom/dynamic temp/speed in PS2 games (need latest EMUs from kozarovv)
+- [XAI] Added 'Toggle Demo Unlocker' option
+- [XAI] Added 'Toggle Epilepsy Warning' option
+- [XAI] Updated Trophy Unlocker code and XAI menu
+- [XAI] Improved CBOMB fix
+- [XAI] Code improved
+
+## Updater package version: 1.24 :package:
 - [XAI] Added [Toggle XMB Waves] option for FW 2.70 waves (Only PEX/D-PEX/CEX)
 
 ## Updater package version: 1.23 :package:
