@@ -17,7 +17,17 @@ The application uses beeps to let the user know if the update has been completed
 - **TRIPLE BEEP:** Error when updating
 
 
-## Updater package version: 1.25 :package: :new:
+## Updater package version: 1.28 :package: :new:
+- Added option to toggle SACD support (Thanks to @sagemono)
+
+## Updater package version: 1.27 :package:
+- Added option to set Duckduckgo search engine as homepage in web browser
+
+## Updater package version: 1.26 :package:
+- Fixed update via internet
+- Updated certificates
+
+## Updater package version: 1.25 :package:
 - [XAI] Added support for CFW 4.93
 - [XAI] Added option to set custom/dynamic temp/speed in PS2 games (need latest EMUs from kozarovv)
 - [XAI] Added 'Toggle Demo Unlocker' option
