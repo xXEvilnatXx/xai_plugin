@@ -19,6 +19,8 @@ The application uses beeps to let the user know if the update has been completed
 
 ## Updater package version: 1.28 :package: :new:
 - Added option to toggle SACD support (Thanks to @sagemono)
+- Improved [Fix CBOMB] option
+- Fixed crash while using [Check TargetID]
 
 ## Updater package version: 1.27 :package:
 - Added option to set Duckduckgo search engine as homepage in web browser
